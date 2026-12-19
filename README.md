@@ -2,7 +2,7 @@
 # ⚡ PixelOS For Asteroids
 
 An Android Operating System Based On AOSP.  
-This guide will help you **set up, sync, and build The Clover Project** for **Nothing 3A / PRO**.  
+This guide will help you **set up, sync, and build PixelOS** for **Nothing 3A / PRO**.  
 
 ---
 
@@ -26,11 +26,11 @@ Make sure your system has the following installed:
 ---
 
 ## 📂 Setup Repository
-Clone and initialize The Clover Project repository:
+Clone and initialize the PixelOS repository:
 
 ```bash
 mkdir -p PixelOS && cd PixelOS
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen --git-lfs
+repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-qpr2 --git-lfs
 ```
 
 ---
@@ -40,7 +40,7 @@ Add device-specific manifest for Nothing 3A / Pro AKA asteroids:
 
 ```bash
 mkdir -p .repo/local_manifests
-wget https://raw.githubusercontent.com/TheCloverProject-Asteroids/android_manifest/refs/heads/seventeen/asteroids.xml      -O .repo/local_manifests/asteroids.xml
+wget https://raw.githubusercontent.com/TheCloverProject-Asteroids/android_manifest/refs/heads/seventeen-qpr2/asteroids.xml      -O .repo/local_manifests/asteroids.xml
 ```
 
 Sync the repository:

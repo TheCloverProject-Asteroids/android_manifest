@@ -5,19 +5,18 @@
             fetch="https://github.com/TheCloverProject-Asteroids/"
             sync-c="true"
             sync-tags="false"
-            revision="17" />
+            revision="seventeen-qpr2" />
 
     <remote name="dt-gl" 
             fetch="https://gitlab.com/thecloverproject-asteroids/"
             sync-c="true"
             sync-tags="false"
-            revision="17" />
+            revision="seventeen-qpr2" />
 
     <!-- Device Tree -->
     <project name="android_device_nothing_asteroids"
              path="device/nothing/asteroids"
-             remote="dt" 
-             revision="seventeen" />
+             remote="dt" />
 
     <!-- Kernel Source -->
     <project name="android_kernel_nothing_sm7635"
